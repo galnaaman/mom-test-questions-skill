@@ -75,4 +75,3 @@ Manus will generate a structured question set like:
 ## Credits
 
 Based on **The Mom Test** by [Rob Fitzpatrick](https://twitter.com/robfitz) — [momtestbook.com](http://momtestbook.com).
-Skill created with [Manus](https://manus.im).
