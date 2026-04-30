@@ -1,15 +1,23 @@
-# Mom Test Questions — Manus Skill
+# Mom Test Questions — Agent Skill
 
-A [Manus](https://manus.im) skill for generating, evaluating, and improving customer interview questions based on **The Mom Test** by Rob Fitzpatrick.
+A skill for generating, evaluating, and improving customer interview questions based on **The Mom Test** by Rob Fitzpatrick.
 
 > *"Talk about their life instead of your idea. Ask about specifics in the past instead of generics or opinions about the future. Talk less and listen more."*
 > — The Mom Test, Rob Fitzpatrick
 
 ---
 
+## Install
+
+```bash
+npx skills add galnaaman/mom-test-questions-skill
+```
+
+---
+
 ## What This Skill Does
 
-Once installed, this skill enables Manus to:
+Once installed, this skill enables your AI agent to:
 
 1. **Generate** a structured question set for any customer segment and problem domain — Opening, Core, Digging, and Closing questions, each annotated with the signal it surfaces.
 2. **Evaluate** an existing list of interview questions and rate each one as `PASS`, `FLUFF RISK`, or `FAIL`, with improved rewrites for every bad question.
@@ -17,16 +25,33 @@ Once installed, this skill enables Manus to:
 
 ---
 
-## How to Install
+## Example Usage
 
-### Option 1 — Install via Manus UI
-Download the `.skill` file from the [Releases](../../releases) page and add it to your Manus skills library.
+**Prompt:** *"Help me prepare questions to interview small business owners about their invoicing pain points."*
 
-### Option 2 — Clone and add manually
-```bash
-git clone https://github.com/galnaaman/mom-test-questions-skill.git
-cp -r mom-test-questions-skill/skills/mom-test-questions ~/.manus/skills/
-```
+Your agent will generate a structured question set like:
+
+**Opening**
+- "Walk me through how you typically handle invoicing for a new client." *(maps baseline workflow)*
+- "Tell me about the last time an invoice caused you a headache." *(anchors to past specifics)*
+
+**Core**
+- "Why do you handle it that way instead of using software?" *(surfaces root motivation)*
+- "What are the implications when an invoice goes unpaid or delayed?" *(separates real pain from tolerable annoyance)*
+- "What else have you tried to fix this?" *(reveals commitment level)*
+- "How much time per week does invoicing take, and what does that cost you?" *(price anchor)*
+
+**Closing**
+- "Who else should I talk to about this?"
+- "Is there anything else I should have asked?"
+
+---
+
+## The Mom Test — Core Rules
+
+1. Talk about **their life**, not your idea
+2. Ask about **specifics in the past**, not generics or opinions about the future
+3. **Talk less, listen more**
 
 ---
 
@@ -39,36 +64,6 @@ skills/mom-test-questions/
     ├── question-bank.md              # Good/bad questions, digging patterns, fluff anchoring
     └── cheatsheet.md                 # Full process checklist, signal symbols, meeting framing
 ```
-
----
-
-## The Mom Test — Core Rules
-
-1. Talk about **their life**, not your idea
-2. Ask about **specifics in the past**, not generics or opinions about the future
-3. **Talk less, listen more**
-
----
-
-## Example Usage
-
-**Prompt:** *"Help me prepare questions to interview small business owners about their invoicing pain points."*
-
-Manus will generate a structured question set like:
-
-**Opening**
-- "Walk me through how you typically handle invoicing for a new client." *(maps baseline workflow)*
-- "Tell me about the last time an invoice caused you a headache." *(anchors to past specifics)*
-
-**Core**
-- "Why do you handle it that way instead of using software?" *(surfaces root motivation)*
-- "What are the implications when an invoice goes unpaid or gets delayed?" *(separates real pain from tolerable annoyance)*
-- "What else have you tried to fix this?" *(reveals commitment level)*
-- "How much time per week does invoicing take you, and what does that cost?" *(price anchor)*
-
-**Closing**
-- "Who else should I talk to about this?"
-- "Is there anything else I should have asked?"
 
 ---
 
